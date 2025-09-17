@@ -18,8 +18,8 @@ A simple, fast, and responsive calculator built with **React** and **Vite**.
 Clone the repository and install dependencies:  
 
 ```bash
-git clone https://github.com/RishiChauhan011/React-js.git
-cd your-repo-name
+git clone https://github.com/RishiChauhan011/React-Js.git
+cd React-Js
 npm install
 
 ## ▶️ Run Locally
